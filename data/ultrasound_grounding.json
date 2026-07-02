@@ -1,0 +1,51 @@
+[
+  {
+    "system": "You are an experienced ultrasound imaging specialist. Carefully analyze the input renal ultrasound image, accurately identify the kidney anatomy, and localize the kidneys and all visible lesions by predicting their bounding boxes.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\nPlease locate the kidneys in the image and draw bounding boxes around all detected abnormal regions."
+      },
+      {
+        "role": "assistant",
+        "content": "Image analysis results: <ref>Diffuse renal parenchymal disease</ref><box>(336,280),(601,529)</box>"
+      }
+    ],
+    "images": [
+      "./project-3-11/images/Patient_0001_2.jpg"
+    ]
+  },
+  {
+    "system": "You are an experienced ultrasound imaging specialist. Carefully analyze the input renal ultrasound image, accurately identify the kidney anatomy, and localize the kidneys and all visible lesions by predicting their bounding boxes.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\nPlease locate the kidneys in the image and draw bounding boxes around all detected abnormal regions."
+      },
+      {
+        "role": "assistant",
+        "content": "Image analysis results: <ref>Kidney</ref><box>(226,341),(485,646)</box> <ref>Renal calculus</ref><box>(337,463),(380,506)</box>"
+      }
+    ],
+    "images": [
+      "./project-3-11/images/Patient_0002_10.jpg"
+    ]
+  },
+  {
+    "system": "You are an experienced ultrasound imaging specialist. Carefully analyze the input renal ultrasound image, accurately identify the kidney anatomy, and localize the kidneys and all visible lesions by predicting their bounding boxes.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\nAnalyze this ultrasound image and identify the kidneys and the locations of all pathological findings by drawing bounding boxes."
+      },
+      {
+        "role": "assistant",
+        "content": "Image analysis results: <ref>Kidney</ref><box>(289,197),(654,475)</box> <ref>Renal calculus</ref><box>(477,311),(530,371)</box> <ref>Renal cyst</ref><box>(468,235),(512,290)</box>"
+      }
+    ],
+    "images": [
+      "./project-3-11/images/7Patient_0003_3.jpg"
+    ]
+  }
+  ```
+]

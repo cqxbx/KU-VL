@@ -1,0 +1,75 @@
+[
+  {
+    "system": "You are an experienced ultrasonologist specializing in renal ultrasound interpretation and report generation. Based on the provided ultrasound image, generate the imaging findings and diagnosis following the standard format of a renal ultrasound report.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Please describe the findings of this left kidney ultrasound image."
+      },
+      {
+        "role": "assistant",
+        "content": "The left kidney measures approximately 88 mm × 43 mm. The renal capsule is irregular with poorly defined corticomedullary differentiation. Diffusely increased echogenicity of the renal parenchyma is observed."
+      },
+      {
+        "role": "user",
+        "content": "Based on the above image and findings, please provide the diagnosis."
+      },
+      {
+        "role": "assistant",
+        "content": "Chronic diffuse renal parenchymal disease of the left kidney."
+      }
+    ],
+    "images": [
+      "./project-3-11/images/Patient_0001_2.jpg"
+    ]
+  },
+  {
+    "system": "You are an experienced ultrasonologist specializing in renal ultrasound interpretation and report generation. Based on the provided ultrasound image, generate the imaging findings and diagnosis following the standard format of a renal ultrasound report.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Please describe the findings of this left kidney ultrasound image."
+      },
+      {
+        "role": "assistant",
+        "content": "The left kidney is normal in size with a smooth capsule. Several hyperechoic foci with posterior acoustic shadowing are identified within the left renal sinus, the largest measuring approximately 6 mm. The remaining renal parenchyma demonstrates homogeneous echogenicity, and the renal sinus appears hyperechoic."
+      },
+      {
+        "role": "user",
+        "content": "Based on the above image and findings, please provide the diagnosis."
+      },
+      {
+        "role": "assistant",
+        "content": "Left renal calculi."
+      }
+    ],
+    "images": [
+      "./project-3-11/images/Patient_0002_10.jpg"
+    ]
+  },
+  {
+    "system": "You are an experienced ultrasonologist specializing in renal ultrasound interpretation and report generation. Based on the provided ultrasound image, generate the imaging findings and diagnosis following the standard format of a renal ultrasound report.",
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>Please describe the findings of this renal ultrasound image."
+      },
+      {
+        "role": "assistant",
+        "content": "The left kidney is normal in size with a smooth capsule. Homogeneous echogenicity of the renal parenchyma is observed. Multiple hyperechoic foci with posterior acoustic shadowing are present within the left renal sinus, the largest measuring approximately 3 mm in the upper-to-mid portion. In addition, several thin-walled anechoic cystic lesions are identified within the left renal parenchyma, the largest measuring approximately 16.5 mm × 8.9 mm. Multiple coarse punctate echogenic foci are noted along the cyst wall, with good posterior acoustic enhancement. The remaining renal parenchyma is homogeneous, and the renal sinus is hyperechoic."
+      },
+      {
+        "role": "user",
+        "content": "Based on the above image and findings, please provide the diagnosis."
+      },
+      {
+        "role": "assistant",
+        "content": "1. Left renal calculi. 2. Cystic lesion of the left kidney (renal cyst) with cyst wall calcification."
+      }
+    ],
+    "images": [
+      "./project-3-11/images/7Patient_0003_3.jpg"
+    ]
+  }
+  ```
+]
